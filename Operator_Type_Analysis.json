@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "independent_operators": 0,
+    "owner_operators": 24,
+    "provider_drivers": 76,
+    "pure_business_certs": 0,
+    "pure_personal_certs": 0,
+    "mixed_certs": 0
+  },
+  "classification_logic": {
+    "independent_operator": "IsBusinessFormation=True AND ProviderID=None",
+    "owner_operator": "IsBusinessFormation!=True AND ProviderID=None",
+    "provider_driver": "ProviderID is not None"
+  },
+  "business_certifications": [],
+  "personal_certifications": [],
+  "mixed_certifications": []
+}

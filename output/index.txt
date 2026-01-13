@@ -1,0 +1,492 @@
+================================================================================
+OPERATOR CERTIFICATION GAP ANALYSIS - INDEX
+================================================================================
+Generated: 2025-12-13T14:14:38.593Z
+Total Operators: 50
+================================================================================
+
+1. null null
+   ID: 0BC4BE11-F7A4-4FFB-8E3D-2DA867E58744
+   Division: 3 - TX
+   Status: Configuration Error
+
+2.   Salah Ahmed
+   ID: B7992E74-C535-4B0A-BFB5-939176A4022B
+   Division: 12 - PA
+   Status: Configuration Error
+
+3.  connece williams 
+   ID: F685DF93-0294-459C-9C26-CCB8E70AE5DF
+   Division: 3 - TX | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+4.  mustapha abbamekki
+   ID: F4130833-DD1B-4370-B748-302110161C14
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+5.  victor Anchante
+   ID: 7A219F8D-EB34-4FEC-980D-1310774BFC4B
+   Division: 3 - TX | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+6. 18 up
+   ID: 857BCED5-A021-42B1-BA0A-EC89A1BA0751
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+7. Aailiyah Gipson
+   ID: C932E244-B95C-46D0-99FF-8AF73E08B1E4
+   Division: 3 - TX | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+8. Aaliyah Thompson 
+   ID: A606A0BA-6C3E-46E8-907B-467D3EDDA9B7
+   Division: 11 - GA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+9. Aarik ford
+   ID: B1E12476-D617-4F0E-B6E7-E2BBF87DAEE7
+   Division: 8 - OH | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 9
+     - Ohio Driver's License Verification
+     - W9
+     - Purchase Your Courses
+     - CTAA Passenger Assistance
+     - DRIVERS LICENSE BACK
+     - Drivers License
+     - Driver's License_BACKSIDE 
+     - Social Security Card
+     - Defensive Driving
+
+10. Aaron Auerbach
+   ID: 0C838B98-6F61-4F09-9AAB-877B8824E52C
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+11. Aaron Bedard
+   ID: 8014B440-E576-4142-966E-AC9D58B770A2
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+12. Aaron  bishop 
+   ID: 45A87316-2084-4E57-8DDB-9AB67D9FB391
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+13. Aaron  Hoye
+   ID: A62E0D86-0929-4B04-8741-34F401B906A8
+   Division: 3 - TX | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+14. Aaron  Scott
+   ID: 125BF997-A707-4664-935D-DF3E76474039
+   Division: 11 - GA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+15. Aaron  Thornton 
+   ID: 27357D04-6C97-4A95-8026-23B2C8FDB9AE
+   Division: 11 - GA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+16. Aaron Wilson
+   ID: 32219F81-462D-4AEE-B202-7B3FEBADF6AB
+   Division: 3 - TX | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+17. Aatif  Anwar
+   ID: A47455CE-2C90-42D9-A375-21DD7AB17288
+   Division: 99 - AUTOSYNC | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 10
+     - CPR/FA/AED
+     - Purchase Your Courses
+     - Driver's License_BACKSIDE
+     - Chauffer's License
+     - Drivers License
+     - CTAA Passenger Assist
+     - Social Security Card
+     - CTAA Passenger Assistance
+     - W9
+     - Defensive Driving
+
+18. ab  test
+   ID: 149BA17E-4B92-4B33-803B-B1C8E858AB5A
+   Division: 9 - AZ | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: Onboarding
+   Missing Certifications: 7
+     - Driver License 
+     - CTAA Passenger Assistance
+     - Social Security Card
+     - Defensive Driving 
+     - Purchase your courses
+     - Drivers License_Backside
+     - CPR/AED/FIRST AID
+
+19. Ab test
+   ID: 5C078534-21D5-4998-86AC-865B0174A8FC
+   Division: 5 - CA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+20. Ab test
+   ID: 1B84A4AB-8C66-4F6E-B836-0A4DDFC8F17B
+   Division: 9 - AZ | Email: N/A
+   Current Stage: Onboarding
+   Next Stage: Credentialing
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+21. ab  testing
+   ID: 6FC3A52F-BEC9-479B-BA28-8961CA5E0556
+   Division: 11 - GA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - BackgroundCheck
+     - Motor Vehicle Report (MVR)
+
+22. ab final test
+   ID: A3D8EDCE-9270-45DB-BDAC-918069260AD9
+   Division: 9 - AZ | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: Onboarding
+   Missing Certifications: 7
+     - Driver License 
+     - CTAA Passenger Assistance
+     - Social Security Card
+     - Defensive Driving 
+     - Purchase your courses
+     - Drivers License_Backside
+     - CPR/AED/FIRST AID
+
+23. Abas Menye
+   ID: D9EC951B-D4C4-4B0B-A336-1AD154284A3E
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+24. Abas Menye
+   ID: 2F1BEB58-9A84-4A27-A088-5878521D23AF
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+25. ABATE  ATOMSSA
+   ID: 80D6C54A-684D-4F83-B2AC-BEE7D6548201
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+26. Abba Lawrence
+   ID: 82EAF1B6-41E6-4F85-8739-3F43A5389F4B
+   Division: 3 - TX
+   Status: Configuration Error
+
+27. Abbas Ageed
+   ID: 6156F715-6775-44C7-81BE-CBDE22751521
+   Division: 12 - PA
+   Status: Configuration Error
+
+28. Abby Hay
+   ID: 95D4DA1E-84A0-43AA-A65D-EAF9BBFB0758
+   Division: 4 - NV
+   Status: Configuration Error
+
+29. Abd Allah Ameen
+   ID: 9D627897-A9C9-4796-BDCB-4B4BD1CA164D
+   Division: 99 - AUTOSYNC | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 10
+     - CPR/FA/AED
+     - Purchase Your Courses
+     - Driver's License_BACKSIDE
+     - Chauffer's License
+     - Drivers License
+     - CTAA Passenger Assist
+     - Social Security Card
+     - CTAA Passenger Assistance
+     - W9
+     - Defensive Driving
+
+30. Abdalbasit  Hassan 
+   ID: 54204401-EE6D-4FBA-86E9-4CBD23AB7578
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+31. Abdalkhadir  Ahmed
+   ID: 4971A992-F0CC-4191-BECB-29DBC56DE524
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+32. Abdallah  bichara
+   ID: 17E0B533-9E57-4E3F-A586-68EC8119A0D4
+   Division: 12 - PA | Email: N/A
+   Current Stage: COMPLIANCE REVIEW
+   Next Stage: SBPC APPROVED FOR SERVICE
+   Missing Certifications: 1
+     - COMPLIANCE REVIEW
+
+33. abdel elkawas
+   ID: 7A970B28-084F-455C-948B-AEE632AAABAA
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+34. Abdelazeim  Omer 
+   ID: 903751F8-9027-498D-A232-9EC3179D6770
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+35. abdeldyem  Hassan
+   ID: DD5E9AE3-B6A8-4B9D-A908-F8021C54980A
+   Division: 12 - PA | Email: N/A
+   Current Stage: ONBOARDING
+   Next Stage: REGISTRATION
+   Missing Certifications: 5
+     - Drivers License
+     - Social Security Card
+     - Defensive Driving
+     - Driver's License_BACKSIDE
+     - CTAA Passenger Assistance
+
+36. Abdelfettah  Elabidi 
+   ID: B8103AEC-17DA-4579-BFA2-F4906EA392A4
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+37. Abdelkarim Mustafa 
+   ID: 0385775E-1052-468A-ABF7-C4B1BD25C336
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+38. ABDELMADJID Hassani
+   ID: 3A5EFFBA-9AE0-4ED5-8D66-1ED4BB11F92A
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+39. Abdelmonem  Musa
+   ID: D7391652-110C-409C-90F9-2DBA9D805F5D
+   Division: 12 - PA | Email: N/A
+   Current Stage: ONBOARDING
+   Next Stage: REGISTRATION
+   Missing Certifications: 5
+     - Drivers License
+     - Social Security Card
+     - Defensive Driving
+     - Driver's License_BACKSIDE
+     - CTAA Passenger Assistance
+
+40. Abdelrahman  Adam
+   ID: 17D710BA-2E4E-4D46-910F-74386B42727D
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+41. Abdelrazig  Ibrahim 
+   ID: 65E54B49-BBF9-4730-AAE0-B4B7F898B27B
+   Division: 12 - PA | Email: N/A
+   Current Stage: ONBOARDING
+   Next Stage: REGISTRATION
+   Missing Certifications: 5
+     - Drivers License
+     - Social Security Card
+     - Defensive Driving
+     - Driver's License_BACKSIDE
+     - CTAA Passenger Assistance
+
+42. Abdelrazig Ibrahim
+   ID: 7C30465A-96B4-45E7-9429-11ED3C41C288
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+43. abderrahim akouz
+   ID: 477F60F3-7499-4228-B199-A04752D19A4A
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+44. Abderrahim Akouz
+   ID: 25E2D7DD-41B8-4652-8B18-3CB2B08A5514
+   Division: 12 - PA
+   Status: Configuration Error
+
+45. Abderrahim  snibla
+   ID: 865EC49F-240B-42E3-A4C6-9892D3221547
+   Division: 12 - PA | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - MVR
+     - BackgroundCheck
+
+46. Abderrahim  Snibla
+   ID: 7C5E36EF-0656-42E0-8049-6501DDB8BD26
+   Division: 12 - PA
+   Status: Configuration Error
+
+47. Abderrahmane boumama
+   ID: B70D3A89-16DE-4A2B-B6B6-E3F3BC71DEEA
+   Division: 8 - OH | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 9
+     - Ohio Driver's License Verification
+     - W9
+     - Purchase Your Courses
+     - CTAA Passenger Assistance
+     - DRIVERS LICENSE BACK
+     - Drivers License
+     - Driver's License_BACKSIDE 
+     - Social Security Card
+     - Defensive Driving
+
+48. ABDESLAM ZAKRI
+   ID: E2E51B01-4FC7-493C-BDC9-8064BC976EE8
+   Division: 99 - AUTOSYNC | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 10
+     - CPR/FA/AED
+     - Purchase Your Courses
+     - Driver's License_BACKSIDE
+     - Chauffer's License
+     - Drivers License
+     - CTAA Passenger Assist
+     - Social Security Card
+     - CTAA Passenger Assistance
+     - W9
+     - Defensive Driving
+
+49. Abdi Negeri
+   ID: 42AE2CC2-D2A0-445B-B3FA-073F28072BC5
+   Division: 10 - OR | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: CREDENTIALING
+   Missing Certifications: 2
+     - Background Check
+     - Motor Vehicle Report (MVR)
+
+50. Abdirahman  Abdi
+   ID: 010F755E-C151-49BB-871B-A2988B3D91DB
+   Division: 8 - OH | Email: N/A
+   Current Stage: REGISTRATION
+   Next Stage: ONBOARDING
+   Missing Certifications: 9
+     - Ohio Driver's License Verification
+     - W9
+     - Purchase Your Courses
+     - CTAA Passenger Assistance
+     - DRIVERS LICENSE BACK
+     - Drivers License
+     - Driver's License_BACKSIDE 
+     - Social Security Card
+     - Defensive Driving
+

@@ -1,0 +1,617 @@
+====================================================================================================
+COMPREHENSIVE WORKFLOW DUPLICATE OrderID ANALYSIS
+====================================================================================================
+
+Generated: 2025-12-12
+Total Divisions Scanned: 23
+Total Duplicate OrderID Instances Found: 22
+
+====================================================================================================
+SUMMARY BY ORDERID
+====================================================================================================
+
+NOTE: "Affected" means these divisions have MULTIPLE StatusTypes configured at the same OrderID,
+      creating alternative workflow paths. This could be intentional design or a configuration error.
+
+--------------------------------------------------------------------------------
+OrderID 2: 6 divisions have DUPLICATE statuses at this position
+--------------------------------------------------------------------------------
+  Divisions: 11 - GA, 2 - IL, 5 - CA, 6 - FL, 7 - MI, 8 - OH
+  
+  What's configured:
+    - Path A: COMPLIANCE REVIEW (PizzaStatusID: 569C3481...)
+    - Path B: ONBOARDING (PizzaStatusID: D884F3D1...)
+  
+  Status: ⚠️ REQUIRES REVIEW - Compliance Review appears at BOTH OrderID 2 AND OrderID 7-8
+          Question: Is this intentional branching or a data error?
+          Note: Same 6 divisions have Compliance Review at OrderID 2 AND also at OrderID 7/8.
+          Recommendation: Verify with business team if Compliance Review should appear twice.
+
+--------------------------------------------------------------------------------
+OrderID 3: 6 divisions have DUPLICATE statuses at this position
+--------------------------------------------------------------------------------
+  Divisions: 11 - GA, 2 - IL, 5 - CA, 6 - FL, 7 - MI, 8 - OH
+  
+  What's configured:
+    - Path A: CREDENTIALING (PizzaStatusID: 0AFED8D9...)
+    - Path B: CONTRACTING (PizzaStatusID: 0F3DDDE2...)
+  
+  Status: ✓ Likely INTENTIONAL - Appears to be legitimate workflow branching
+          Some operators need credentialing verification, others go straight to contracting.
+
+--------------------------------------------------------------------------------
+OrderID 4: 6 divisions have DUPLICATE statuses at this position
+--------------------------------------------------------------------------------
+  Divisions: 11 - GA, 2 - IL, 5 - CA, 6 - FL, 7 - MI, 8 - OH
+  
+  What's configured:
+    - Path A: VEHICLE LEASING (PizzaStatusID: F8A05A66...)
+    - Path B: DOT SCREENING (PizzaStatusID: 80E13E31...)
+  
+  Status: ✓ Likely INTENTIONAL - Appears to be legitimate workflow branching
+          Different operators may need different requirements at this stage.
+
+--------------------------------------------------------------------------------
+OrderID 10: 4 divisions have DUPLICATE statuses at this position
+--------------------------------------------------------------------------------
+  Divisions: 10 - OR, 11 - GA, 7 - MI, 8 - OH
+  
+  What's configured:
+    - Path A: IN-SERVICE (PizzaStatusID: FA64C4A7...) - Final active status
+    - Path B: VEHICLE LEASING (PizzaStatusID: F8A05A66...) - Alternative final status
+  
+  Status: ✓ Likely INTENTIONAL - Alternative final stages based on operator type
+          Some operators complete at In-Service, others at Vehicle Leasing stage.
+
+
+====================================================================================================
+DETAILED BREAKDOWN BY DIVISION
+====================================================================================================
+
+--------------------------------------------------------------------------------
+DIVISION: 10 - OR
+OrderID: 10
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: In-Service
+    Description: In-Service
+    PizzaStatusID: FA64C4A7-322A-40F0-A161-EEDD422F49C2
+    StatusTypeID: None
+    MobileAppOrder: 8
+
+  Path 2:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+--------------------------------------------------------------------------------
+DIVISION: 11 - GA
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+  Path 2:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+--------------------------------------------------------------------------------
+DIVISION: 11 - GA
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+  Path 2:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+--------------------------------------------------------------------------------
+DIVISION: 11 - GA
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+--------------------------------------------------------------------------------
+DIVISION: 11 - GA
+OrderID: 10
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: In-Service
+    Description: In-Service
+    PizzaStatusID: FA64C4A7-322A-40F0-A161-EEDD422F49C2
+    StatusTypeID: None
+    MobileAppOrder: 8
+
+--------------------------------------------------------------------------------
+DIVISION: 2 - IL
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+  Path 2:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+--------------------------------------------------------------------------------
+DIVISION: 2 - IL
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+  Path 2:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+--------------------------------------------------------------------------------
+DIVISION: 2 - IL
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+--------------------------------------------------------------------------------
+DIVISION: 5 - CA
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+  Path 2:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+--------------------------------------------------------------------------------
+DIVISION: 5 - CA
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+  Path 2:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+--------------------------------------------------------------------------------
+DIVISION: 5 - CA
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+--------------------------------------------------------------------------------
+DIVISION: 6 - FL
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+  Path 2:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+--------------------------------------------------------------------------------
+DIVISION: 6 - FL
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+  Path 2:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+--------------------------------------------------------------------------------
+DIVISION: 6 - FL
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+--------------------------------------------------------------------------------
+DIVISION: 7 - MI
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+  Path 2:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+--------------------------------------------------------------------------------
+DIVISION: 7 - MI
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+  Path 2:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+--------------------------------------------------------------------------------
+DIVISION: 7 - MI
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+--------------------------------------------------------------------------------
+DIVISION: 7 - MI
+OrderID: 10
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+  Path 2:
+    PizzaStatus: In-Service
+    Description: In-Service
+    PizzaStatusID: FA64C4A7-322A-40F0-A161-EEDD422F49C2
+    StatusTypeID: None
+    MobileAppOrder: 8
+
+--------------------------------------------------------------------------------
+DIVISION: 8 - OH
+OrderID: 2
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Onboarding
+    Description: Onboarding Descriptions
+    PizzaStatusID: D884F3D1-8AA3-48A3-B172-DF754283F4C2
+    StatusTypeID: None
+    MobileAppOrder: 1
+
+  Path 2:
+    PizzaStatus: Compliance Review
+    Description: Compliance Review
+    PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+    StatusTypeID: None
+    MobileAppOrder: 5
+
+--------------------------------------------------------------------------------
+DIVISION: 8 - OH
+OrderID: 3
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: Credentialing
+    Description: Credentialing Description
+    PizzaStatusID: 0AFED8D9-D0FC-4CB6-A062-4240A13D5CBB
+    StatusTypeID: None
+    MobileAppOrder: 2
+
+  Path 2:
+    PizzaStatus: Contracting
+    Description: Contracting Description
+    PizzaStatusID: 0F3DDDE2-1920-4E71-A40A-7610F5C58FAC
+    StatusTypeID: None
+    MobileAppOrder: 6
+
+--------------------------------------------------------------------------------
+DIVISION: 8 - OH
+OrderID: 4
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: DOT Screening
+    Description: DOT Screening Description
+    PizzaStatusID: 80E13E31-FC68-4AA2-BCE7-48A4A1FFBB2B
+    StatusTypeID: None
+    MobileAppOrder: 3
+
+  Path 2:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+--------------------------------------------------------------------------------
+DIVISION: 8 - OH
+OrderID: 10
+Number of Alternative Paths: 2
+--------------------------------------------------------------------------------
+
+  Path 1:
+    PizzaStatus: In-Service
+    Description: In-Service
+    PizzaStatusID: FA64C4A7-322A-40F0-A161-EEDD422F49C2
+    StatusTypeID: None
+    MobileAppOrder: 8
+
+  Path 2:
+    PizzaStatus: Vehicle Leasing
+    Description: Vehicle Leasing Description
+    PizzaStatusID: F8A05A66-09D9-4C19-A808-643BF3E3A798
+    StatusTypeID: None
+    MobileAppOrder: 7
+
+
+====================================================================================================
+PATTERN ANALYSIS
+====================================================================================================
+
+Most Common Status Pairs at Same OrderID:
+
+  Compliance Review + Onboarding: 6 divisions
+  Contracting + Credentialing: 6 divisions
+  DOT Screening + Vehicle Leasing: 6 divisions
+  In-Service + Vehicle Leasing: 4 divisions
+
+
+====================================================================================================
+ITEMS REQUIRING BUSINESS REVIEW
+====================================================================================================
+
+1. COMPLIANCE REVIEW AT OrderID 2 (NEEDS VERIFICATION)
+   PizzaStatusID: 569C3481-69A6-4CDC-87E8-D500E66770CD
+   Affected Divisions: 2-IL, 5-CA, 6-FL, 7-MI, 8-OH, 11-GA
+   Issue: Compliance Review appears at OrderID 2 AND ALSO at OrderID 7-8 in same divisions
+   Question: Is this intentional (two compliance checkpoints) or a configuration mistake?
+   Recommended Action: Verify with business/operations team before making changes
+
+====================================================================================================
+POTENTIAL ISSUES TO REVIEW
+====================================================================================================
+
+
+Division 10 - OR:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Orientation: OrderIDs [5, 6, 7]
+    - Onboarding: OrderIDs [1, 2]
+    - In-Service: OrderIDs [10, 11]
+
+Division 11 - GA:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Compliance Review: OrderIDs [2, 8]
+    - Onboarding: OrderIDs [1, 2]
+    - Orientation: OrderIDs [6, 7]
+    - Contracting: OrderIDs [3, 9]
+    - In-Service: OrderIDs [10, 11]
+    - Vehicle Leasing: OrderIDs [4, 10]
+
+Division 12 - PA:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Orientation: OrderIDs [5, 6]
+    - Onboarding: OrderIDs [1, 2]
+
+Division 2 - IL:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Contracting: OrderIDs [3, 9]
+    - Vehicle Leasing: OrderIDs [4, 10]
+    - Orientation: OrderIDs [5, 6, 7]
+    - Onboarding: OrderIDs [1, 2]
+    - Compliance Review: OrderIDs [2, 8]
+
+Division 3 - TX:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Contracting: OrderIDs [10, 11]
+    - Orientation: OrderIDs [5, 6, 7]
+    - Onboarding: OrderIDs [1, 2]
+    - Compliance Review: OrderIDs [8, 9]
+
+Division 5 - CA:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Compliance Review: OrderIDs [2, 7]
+    - In-Service: OrderIDs [10, 11]
+    - Onboarding: OrderIDs [1, 2]
+    - Vehicle Leasing: OrderIDs [4, 9]
+    - Contracting: OrderIDs [3, 8]
+    - Orientation: OrderIDs [5, 6]
+
+Division 6 - FL:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Onboarding: OrderIDs [1, 2]
+    - Compliance Review: OrderIDs [2, 8]
+    - Vehicle Leasing: OrderIDs [4, 10]
+    - Orientation: OrderIDs [5, 6, 7]
+    - Contracting: OrderIDs [3, 9]
+
+Division 7 - MI:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Compliance Review: OrderIDs [2, 7, 8]
+    - Vehicle Leasing: OrderIDs [4, 10]
+    - Onboarding: OrderIDs [1, 2]
+    - Contracting: OrderIDs [3, 9]
+    - In-Service: OrderIDs [10, 11]
+    - Orientation: OrderIDs [5, 6]
+
+Division 8 - OH:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Onboarding: OrderIDs [1, 2]
+    - Orientation: OrderIDs [5, 6, 7]
+    - Compliance Review: OrderIDs [2, 8]
+    - Contracting: OrderIDs [3, 9]
+    - In-Service: OrderIDs [10, 11]
+    - Vehicle Leasing: OrderIDs [4, 10]
+
+Division 9 - AZ:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Onboarding: OrderIDs [1, 2]
+
+Division 99 - AUTOSYNC:
+  Statuses appearing at MULTIPLE OrderIDs:
+    - Orientation: OrderIDs [5, 6]
+    - Onboarding: OrderIDs [1, 2]
